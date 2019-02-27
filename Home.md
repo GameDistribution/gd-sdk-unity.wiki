@@ -8,7 +8,9 @@ This is the documentation of the "Gamedistribution.com Unity HTML5 SDK plugin" p
 
 Gamedistribution.com is the biggest broker of high quality, cross-platform games. We connect the best game developers to the biggest publishers.
 
-Running into any issues? Check out the F.A.Q. within the Wiki of the github repository before mailing to <a href="support@gamedistribution.com" target="_blank">support@gamedistribution.com</a>
+Running into any issues? 
+
+Check out the F.A.Q. within the Wiki of the github repository before mailing to support@gamedistribution.com
 
 ## Implementation within games
 
