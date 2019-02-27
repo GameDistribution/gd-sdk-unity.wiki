@@ -10,7 +10,7 @@ Gamedistribution.com is the biggest broker of high quality, cross-platform games
 
 Running into any issues? 
 
-Check out the F.A.Q. within the Wiki of the github repository before mailing to <a href="mailto:support@gamedistribution.com">support@gamedistribution.com</a>
+Check out the F.A.Q. within the Wiki of the github repository before mailing to support@gamedistribution.com
 
 ## Implementation within games
 
