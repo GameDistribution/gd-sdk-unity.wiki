@@ -14,7 +14,7 @@ Check out the F.A.Q. within the Wiki of the github repository before mailing to 
 
 ## Implementation within games
 
- 1. Import the .unitypackage into your game.
+ 1. Download and import the .unitypackage into your game (download [here](https://github.com/GameDistribution/gd-sdk-unity/raw/master/GameDistribution_Unity.unitypackage)).
 ![](https://i.imgur.com/GlfyZ3R.png)
 ![](https://i.imgur.com/xIF3Ce2.png)
  1. Drag the prefab "GameDistribution" into your scene.
