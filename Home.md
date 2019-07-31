@@ -81,6 +81,11 @@ public class ExampleClass: MonoBehaviour {
 }
 ```
 
+## Important for Rewarded Ads
+**DO NOT FORGET TO CHECK REWARDED ADS FLAG** on https://developer.gamedistribution.com for your game. Otherwise, your game is unable to request rewarded ads.
+<br><br>
+<img src="https://static.gamedistribution.com/wiki/rewarded-ads-flag.png" width="70%">
+
 ## Best Practice for Rewarded Ads
 
 You can use multiple ad slots for rewarded ads and give your players multiple way of gathering rewards. Samples below is very nice way of implementing this feature.
