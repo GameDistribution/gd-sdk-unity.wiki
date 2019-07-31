@@ -28,13 +28,13 @@ Check out the F.A.Q. within the Wiki of the github repository before mailing to 
     ![](https://static.gamedistribution.com/wiki/gd-html5-sdk-unity-plugin/4.png)
 
 1.  Use GameDistribution.Instance.ShowAd() to show an advertisement.
-    ![](https://static.gamedistribution.com/wiki/gd-html5-sdk-unity-plugin/show-ad-unity.png)
+    ![](https://static.gamedistribution.com/wiki/gd-html5-sdk-unity-plugin/5.png)
 
 1.  Use GameDistribution.Instance.ShowRewardedAd() to show a rewarded advertisement.
-    ![](https://static.gamedistribution.com/wiki/gd-html5-sdk-unity-plugin/show-rewarded-unity.png)
+    ![](https://static.gamedistribution.com/wiki/gd-html5-sdk-unity-plugin/6.png)
 
 1.  Use GameDistribution.Instance.PreloadRewardedAd() to preload a rewarded advertisement
-    ![](https://static.gamedistribution.com/wiki/gd-html5-sdk-unity-plugin/preload-rewarded-unity.png)
+    ![](https://static.gamedistribution.com/wiki/gd-html5-sdk-unity-plugin/7.png)
 
 1.  Make use of the events `GameDistribution.OnResumeGame` and `GameDistribution.OnPauseGame` for resuming/pausing your game in between ads.
 
