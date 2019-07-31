@@ -85,6 +85,8 @@ public class ExampleClass: MonoBehaviour {
 
 You can use multiple ad slots for rewarded ads and give your players multiple way of gathering rewards. Samples below is very nice way of implementing this feature.
 
+Also, check [Superhero.io](https://html5.gamedistribution.com/9faec663ce9b4b1ba4fa6bee4abc53cd/) game to see how rewarded ads are implemented.
+
 `Let them watch an ad to increase their attacks!` <br>
 <img src="https://static.gamedistribution.com/wiki/rewarded-usage-1.png" width="70%">
 <br>
