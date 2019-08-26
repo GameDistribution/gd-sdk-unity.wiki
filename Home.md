@@ -64,12 +64,17 @@ public class ExampleClass: MonoBehaviour {
 
     public void OnPreloadAd(int loaded)
     {
-        // Feedback about preloading ad after called GameDistribution.Instance.PreloadAd
-	// 0: SDK couldn't preload ad
-	// 1: SDK preloaded ad
+        // FEEDBACK ABOUT PRELOADING AD
+		// 0: SDK couldn't preloaded ad
+		// 1: SDK preloaded ad
+    }
+    
+    public void ShowAd()
+    {
+        GameDistribution.Instance.ShowAd();
     }
 
-    public void ShowAd()
+    public void ShowRewardedAd()
     {
         GameDistribution.Instance.ShowRewardedAd();
     }
