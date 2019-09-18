@@ -38,7 +38,7 @@ Check out the F.A.Q. within the Wiki of the github repository before mailing to 
 
 1.  Make use of the events `GameDistribution.OnResumeGame` and `GameDistribution.OnPauseGame` for resuming/pausing your game in between ads.
 
-1.  Make use of the event GameDistribution.OnPreloadAd for checking the availability of rewarded advertisement after called GameDistribution.Instance.PreloadRewardedAd()
+1.  Make use of the event GameDistribution.OnPreloadRewardedVideo for checking the availability of rewarded advertisement after called GameDistribution.Instance.PreloadRewardedAd()
 
 ### Example:
 
@@ -49,7 +49,9 @@ public class ExampleClass: MonoBehaviour {
     {
         GameDistribution.OnResumeGame += OnResumeGame;
         GameDistribution.OnPauseGame += OnPauseGame;
-        GameDistribution.OnPreloadAd += OnPreloadAd;
+        GameDistribution.OnPreloadRewardedVideo += OnPreloadRewardedVideo;
+        GameDistribution.OnRewardedVideoSuccess += OnRewardedVideoSuccess;
+        GameDistribution.OnRewardedVideoFailure += OnRewardedVideoFailure;
     }
 
     public void OnResumeGame()
@@ -62,13 +64,23 @@ public class ExampleClass: MonoBehaviour {
         // PAUSE MY GAME
     }
 
-    public void OnPreloadAd(int loaded)
+    public void OnRewardedVideoSuccess()
     {
-        // FEEDBACK ABOUT PRELOADING AD
-		// 0: SDK couldn't preloaded ad
-		// 1: SDK preloaded ad
+        // Rewarded video succeeded/completed.;
     }
-    
+
+    public void OnRewardedVideoFailure()
+    {
+        // Rewarded video failed.;
+    }
+
+    public void OnPreloadRewardedVideo(int loaded)
+    {
+        // Feedback about preloading ad after called GameDistribution.Instance.PreloadRewardedAd
+        // 0: SDK couldn't preload ad
+        // 1: SDK preloaded ad
+    }
+
     public void ShowAd()
     {
         GameDistribution.Instance.ShowAd();
@@ -86,16 +98,9 @@ public class ExampleClass: MonoBehaviour {
 }
 ```
 
-## Important for Rewarded Ads
-**DO NOT FORGET TO CHECK REWARDED ADS FLAG** on https://developer.gamedistribution.com for your game. Otherwise, your game is unable to request rewarded ads.
-<br><br>
-<img src="https://static.gamedistribution.com/wiki/rewarded-ads-flag.png" width="70%">
-
 ## Best Practice for Rewarded Ads
 
 You can use multiple ad slots for rewarded ads and give your players multiple way of gathering rewards. Samples below is very nice way of implementing this feature.
-
-Also, check [Superhero.io](https://html5.gamedistribution.com/9faec663ce9b4b1ba4fa6bee4abc53cd/) game to see how rewarded ads are implemented.
 
 `Let them watch an ad to increase their attacks!` <br>
 <img src="https://static.gamedistribution.com/wiki/rewarded-usage-1.png" width="70%">
