@@ -40,13 +40,12 @@ Check out the F.A.Q. within the Wiki of the github repository before mailing to 
 
 1.  Make use of the event GameDistribution.OnPreloadRewardedVideo for checking the availability of rewarded advertisement after called GameDistribution.Instance.PreloadRewardedAd()
 
-Correct ad-placement is key for a higher revenue potential of your game. Before you submit, make sure that your game includes a pre-roll and mid-rolls:
+Correct ad-placement is key for a higher revenue potential of your game. Before you submit, make sure that your game includes a **pre-roll** and **mid-rolls**:
 
-**Pre-roll: an ad shown before the user starts playing the game. **
+#### - Pre-roll: an ad shown before the user starts playing the game.
 What you basically want to do is display the pre-roll as fast as possible to the user, so they don’t have the time to change their minds and close the game. 
-
 Best practice: placing the pre-roll on buttons in the loading/splash screen (Start, Play, Continue).
-**Mid-roll: an ad shown in between game sessions. **
+#### - Mid-roll: an ad shown in between game sessions.
 Ideally placed on all non-gameplay buttons, to spread the chance that users will see ads.
 Best practice: placing the mid-rolls on each button in the Game Over/Win screen (Replay, Next, Menu).
 
