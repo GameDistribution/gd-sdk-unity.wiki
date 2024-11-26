@@ -15,7 +15,7 @@ Check out the F.A.Q. within the Wiki of the github repository before mailing to 
 
 ## Implementation within games
 
-1.  Download and import the .unitypackage into your game (download [here](https://github.com/GameDistribution/gd-sdk-unity/raw/master/[gd-package.unitypackage](https://github.com/GameDistribution/gd-sdk-unity/blob/master/gd-package.unitypackage))).
+1.  Download and import the .unitypackage into your game (download [here](https://github.com/GameDistribution/gd-sdk-unity/raw/master/gd-package.unitypackage)).
     ![](https://static.gamedistribution.com/wiki/gd-html5-sdk-unity-plugin/1.png)
     ![](https://static.gamedistribution.com/wiki/gd-html5-sdk-unity-plugin/2.png)
 
